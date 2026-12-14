@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MR JNR FOURNISSEUR PUFF</title>
+  <meta name="description" content="Présentation informative des marques MR JNR.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">
+    <span class="logo-icon">MR</span>
+    <span>MR JNR<small>FOURNISSEUR PUFF</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="nav">
+    <a href="#marques">Les marques</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">BIENVENUE DANS NOTRE UNIVERS</span>
+    <h1>MR JNR<br><span>FOURNISSEUR PUFF</span></h1>
+    <p>Découvrez notre catalogue informatif et explorez les différentes marques présentées.</p>
+    <a href="#marques" class="btn">Découvrir les marques ↓</a>
+  </div>
+  <div class="hero-logo">MR</div>
+</section>
+
+<main>
+<section class="brands section" id="marques">
+  <span class="eyebrow blue">NOTRE SÉLECTION</span>
+  <h2>Nos marques</h2>
+  <p class="intro">Sélectionnez une marque pour consulter sa fiche informative.</p>
+
+  <div class="brand-grid" id="brandGrid"></div>
+
+  <div class="brand-details" id="brandDetails" hidden>
+    <button class="close" id="closeDetail">×</button>
+    <span class="eyebrow blue">FICHE MARQUE</span>
+    <h3 id="detailTitle"></h3>
+    <p id="detailDescription"></p>
+    <h4>Références et modèles</h4>
+    <div id="referenceList" class="reference-list">
+      Les références seront ajoutées lorsque leur liste sera disponible.
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <span class="eyebrow">CONTACT</span>
+    <h2>Une question ?</h2>
+    <p>Contactez-nous pour toute demande d'information générale sur le catalogue.</p>
+  </div>
+  <div class="contact-buttons">
+    <a class="btn whatsapp"
+       href="https://wa.me/33674029600?text=Bonjour%20MR%20JNR%2C%20je%20souhaite%20une%20information%20g%C3%A9n%C3%A9rale."
+       target="_blank" rel="noopener">
+       Contacter sur WhatsApp
+    </a>
+    <a class="btn email"
+       href="mailto:mrjnr45@gmail.com?subject=Demande%20d'information">
+       Contacter par e-mail
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>MR JNR FOURNISSEUR PUFF</strong>
+  <p>Présentation informative des marques et de leurs gammes.</p>
+  <small>© <span id="year"></span> MR JNR</small>
+  <p class="legal">Site informatif. Aucun achat, commande, paiement ou service de livraison n’est proposé.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
