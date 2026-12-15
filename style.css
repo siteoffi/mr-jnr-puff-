@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #17243b;
+}
+
+.header {
+  background: #071b3b;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #36a5ff;
+}
+
+.header p {
+  margin-top: 7px;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #c7d8ee;
+}
+
+.hero {
+  background: linear-gradient(135deg, #071b3b, #0755a2);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #70baff;
+  border-radius: 30px;
+  padding: 8px 18px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin: 22px 0 15px;
+}
+
+.hero h1 span {
+  color: #54b5ff;
+}
+
+.hero p {
+  color: #d5e8ff;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.main-btn {
+  display: inline-block;
+  background: white;
+  color: #0755a2;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.section,
+.selection-section,
+.contact {
+  max-width: 1100px;
+  margin: auto;
+  padding: 55px 20px;
+}
+
+.section h2,
+.selection-section h2,
+.contact h2 {
+  text-align: center;
+  font-size: 28px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #718096;
+  margin: 12px 0 30px;
+  line-height: 1.5;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.brand-card {
+  background: white;
+  padding: 28px 15px;
+  border-radius: 14px;
+  border: 1px solid #e2eaf4;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(20, 55, 100, 0.06);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.brand-card:hover {
+  transform: translateY(-5px);
+  border-color: #1688e8;
+}
+
+.brand-card h3 {
+  font-size: 18px;
+  color: #0755a2;
+  margin-bottom: 10px;
+}
+
+.brand-card p {
+  color: #718096;
+  font-size: 13px;
+}
+
+.brand-card button {
+  margin-top: 18px;
+  border: none;
+  background: #0755a2;
+  color: white;
+  padding: 10px 17px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.brand-details {
+  display: none;
+  margin-top: 15px;
+  padding: 13px;
+  border-radius: 8px;
+  background: #eef6ff;
+  color: #26476c;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.brand-details.show {
+  display: block;
+}
+
+.selection-section {
+  background: white;
+  border-radius: 18px;
+  margin-bottom: 40px;
+}
+
+.selection-count {
+  text-align: center;
+  background: #edf5ff;
+  padding: 15px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+.selection-list {
+  display: grid;
+  gap: 10px;
+}
+
+.selection-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #f4f7fc;
+  padding: 13px;
+  border-radius: 8px;
+}
+
+.selection-item button {
+  border: none;
+  background: #e34d4d;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+  color: #8492a6;
+  padding: 20px;
+}
+
+.clear-btn {
+  display: block;
+  margin: 20px auto 0;
+  background: #17243b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #718096;
+  margin: 15px 0 25px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.contact-buttons a {
+  background: #0755a2;
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.contact-buttons a:first-child {
+  background: #168b55;
+}
+
+footer {
+  background: #071b3b;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  margin-top: 10px;
+  color: #c7d8ee;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .brand-card {
+    padding: 22px 10px;
+  }
+
+  .brand-card h3 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brands-grid {
+    grid-template-columns: 1fr;
+  }
+}
